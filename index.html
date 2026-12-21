@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ألماني A1 للناطقين بالعربية</title>
+<meta name="claude:search" content="تطبيق لتعلم اللغة الألمانية مستوى A1 للناطقين بالعربية. فيه 17 درسا بمفردات مترجمة ونطق صوتي وملاحظات قواعد واختبارات قصيرة مع حفظ التقدم. يشبه تطبيقات تعلم اللغات مثل Duolingo وBabbel. German A1 course for Arabic speakers.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#eef3f7;--panel:#fff;--ink:#14232f;--mute:#5c6e7b;--line:#d5e0e8;--acc:#0b6e8a;--on:#fff;--gold:#e0a526;--ok:#1d8a4f;--bad:#c23b3b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a22;--panel:#18262f;--ink:#e6eef3;--mute:#93a6b3;--line:#2a3b46;--acc:#4cc3e0;--on:#08222b;--gold:#f0bb45;--ok:#4cc58a;--bad:#ef7b7b}}
+:root[data-theme="dark"]{--bg:#0f1a22;--panel:#18262f;--ink:#e6eef3;--mute:#93a6b3;--line:#2a3b46;--acc:#4cc3e0;--on:#08222b;--gold:#f0bb45;--ok:#4cc58a;--bad:#ef7b7b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",system-ui,sans-serif;line-height:1.7}
+main{max-width:560px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:28px;font-weight:800;margin:6px 0 2px}
+h2{font-size:22px;font-weight:800;margin:6px 0 10px}
+.sub{color:var(--mute);margin:0 0 16px}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0 18px}
+.bar i{display:block;height:100%;background:var(--gold)}
+.unit{display:flex;gap:12px;align-items:center;width:100%;text-align:right;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;color:inherit;font:inherit;cursor:pointer}
+.unit b{font-size:17px}.unit small{display:block;color:var(--mute);font-size:13px}
+.unit .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:800}
+.unit .s{margin-inline-start:auto;font-weight:800;color:var(--ok)}
+button{font-family:inherit}
+.btn{display:block;width:100%;background:var(--acc);color:var(--on);border:0;border-radius:10px;padding:13px;font-size:17px;font-weight:800;cursor:pointer;margin-top:14px}
+.back{background:none;border:0;color:var(--acc);font-size:16px;font-weight:600;padding:6px 0;cursor:pointer}
+.note{border-inline-start:4px solid var(--gold);background:var(--panel);padding:10px 14px;border-radius:6px;margin:0 0 14px}
+.w{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;background:var(--panel);border:0;border-bottom:1px solid var(--line);padding:11px 6px;font:inherit;color:inherit;cursor:pointer;text-align:right}
+.w .de{font-weight:800;font-size:18px;direction:ltr}
+.w .ar{color:var(--mute)}
+.q{font-size:24px;font-weight:800;text-align:center;margin:22px 0 18px}
+.q span{direction:ltr;unicode-bidi:isolate}
+.opt{display:block;width:100%;background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:12px;margin-bottom:8px;font:inherit;font-size:17px;color:inherit;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--panel))}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--panel))}
+.big{font-size:56px;font-weight:800;text-align:center;color:var(--acc);margin:26px 0 4px}
+table{width:100%;border-collapse:collapse;direction:ltr;text-align:left;margin-top:8px}
+td{padding:4px 8px;border-bottom:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+var U=[
+{t:"التحية",e:"Begrüßung",n:"كل الأسماء فالألمانية كتبدا بحرف كبير (Danke، Tag). و Guten Tag كتتقال فالنهار لجميع الناس.",w:[["Hallo","مرحبا"],["Guten Morgen","صباح الخير"],["Guten Tag","نهار سعيد"],["Guten Abend","مساء الخير"],["Gute Nacht","تصبح على خير"],["Tschüss","وداعا"],["Auf Wiedersehen","إلى اللقاء"],["Danke","شكرا"],["Bitte","من فضلك / عفوا"],["Entschuldigung","المعذرة"],["Ja","نعم"],["Nein","لا"]]},
+{t:"الأرقام",e:"Zahlen",n:"من 13 لـ 19: الرقم + zehn (dreizehn = 13). العشرات: zwanzig 20، dreißig 30، vierzig 40.",w:[["null","0 صفر"],["eins","1 واحد"],["zwei","2 اثنان"],["drei","3 ثلاثة"],["vier","4 أربعة"],["fünf","5 خمسة"],["sechs","6 ستة"],["sieben","7 سبعة"],["acht","8 ثمانية"],["neun","9 تسعة"],["zehn","10 عشرة"],["zwanzig","20 عشرون"]]},
+{t:"التعريف بالنفس",e:"Vorstellung",n:"الفعل كيجي دايما فالمكان الثاني: Ich heiße Ali. Ich komme aus Marokko. التصريف: ich heiße، du heißt.",w:[["Wie heißt du?","ما اسمك؟"],["Ich heiße ...","اسمي ..."],["Woher kommst du?","من أين أنت؟"],["Ich komme aus Marokko","أنا من المغرب"],["Wo wohnst du?","أين تسكن؟"],["Ich wohne in ...","أسكن في ..."],["Wie alt bist du?","كم عمرك؟"],["Ich bin ... Jahre alt","عمري ... سنة"],["Wie geht's?","كيف حالك؟"],["Gut, danke","بخير، شكرا"],["Freut mich","تشرفت بمعرفتك"]]},
+{t:"العائلة",e:"Familie",n:"فالألمانية 3 أجناس: der للمذكر، die للمؤنث، das للمحايد. احفظ الاسم مع أداته: der Vater، die Mutter، das Kind.",w:[["die Mutter","أم"],["der Vater","أب"],["der Bruder","أخ"],["die Schwester","أخت"],["der Sohn","ابن"],["die Tochter","ابنة"],["die Großmutter","جدة"],["der Großvater","جد"],["die Eltern","الوالدان"],["das Kind","طفل"],["der Mann","زوج / رجل"],["die Frau","زوجة / امرأة"]]},
+{t:"الأكل والمشروبات",e:"Essen und Trinken",n:"النفي: nicht مع الفعل والصفة، و kein مع الاسم. مثال: Ich habe keinen Hunger (ما كنتش جيعان).",w:[["das Brot","خبز"],["das Wasser","ماء"],["die Milch","حليب"],["der Kaffee","قهوة"],["der Tee","شاي"],["der Reis","أرز"],["das Fleisch","لحم"],["der Fisch","سمك"],["der Apfel","تفاحة"],["Ich habe Hunger","أنا جائع"],["Ich habe Durst","أنا عطشان"],["Guten Appetit","بالهناء والشفاء"]]},
+{t:"الوقت والأيام",e:"Zeit und Tage",n:"للسؤال على اليوم: am Montag = يوم الاثنين. للساعة: Es ist drei Uhr = الساعة الثالثة.",w:[["Montag","الاثنين"],["Dienstag","الثلاثاء"],["Mittwoch","الأربعاء"],["Donnerstag","الخميس"],["Freitag","الجمعة"],["Samstag","السبت"],["Sonntag","الأحد"],["heute","اليوم"],["morgen","غدا"],["gestern","أمس"],["Wie spät ist es?","كم الساعة؟"],["die Uhr","ساعة"]]},
+{t:"التسوق",e:"Einkaufen",n:"للطلب بأدب: Ich möchte ein Brot. ein للمذكر والمحايد، eine للمؤنث (eine Tasche).",w:[["Ich möchte ...","أريد ..."],["Wie viel kostet das?","بكم هذا؟"],["teuer","غالي"],["billig","رخيص"],["das Geld","مال"],["der Markt","السوق"],["kaufen","يشتري"],["die Kasse","صندوق الدفع"],["die Tasche","حقيبة"],["die Kleidung","ملابس"],["zu viel","كثير جدا"],["Das ist alles","هذا كل شيء"]]},
+{t:"البيت",e:"Wohnen",n:"كاين = es gibt: Es gibt ein Bad. الجمع كيتبدل: das Zimmer – die Zimmer، das Fenster – die Fenster.",w:[["das Haus","بيت"],["die Wohnung","شقة"],["das Zimmer","غرفة"],["die Küche","مطبخ"],["das Bad","حمام"],["die Tür","باب"],["das Fenster","نافذة"],["der Tisch","طاولة"],["der Stuhl","كرسي"],["das Bett","سرير"],["die Miete","إيجار"],["der Schlüssel","مفتاح"]]},
+{t:"التنقل",e:"Unterwegs",n:"أدوات السؤال: Wo...? أين. Wohin...? إلى أين. Woher...? من أين. مثال: Wo ist der Bahnhof?",w:[["der Bahnhof","محطة القطار"],["der Bus","حافلة"],["der Flughafen","مطار"],["links","يسار"],["rechts","يمين"],["geradeaus","مباشرة"],["Wo ist ...?","أين ...؟"],["die Fahrkarte","تذكرة"],["die Straße","شارع"],["Ich suche ...","أبحث عن ..."],["Hilfe!","النجدة!"],["Entschuldigung, wo ist ...?","المعذرة، أين ...؟"]]},
+{t:"الضمائر والأفعال",e:"Pronomen und Verben",n:"sein (كون): ich bin، du bist، er/sie/es ist، wir sind، ihr seid، sie sind. haben (عند): ich habe، du hast، er hat، wir haben، ihr habt، sie haben. الأفعال العادية: ich lerne، du lernst، er lernt.",w:[["ich","أنا"],["du","أنت"],["er","هو"],["sie","هي"],["wir","نحن"],["ihr","أنتم"],["sie (Plural)","هم"],["lernen","يتعلم"],["sprechen","يتحدث"],["arbeiten","يعمل"],["Ich bin müde","أنا متعب"],["Ich habe Zeit","عندي وقت"]]},
+{t:"جمل التحية اليومية",e:"Alltägliche Sätze",n:"du للأصدقاء والعائلة، و Sie (بحرف كبير) للناس الكبار والرسميين: Wie geht es Ihnen? رسمي، Wie geht es dir? عادي.",w:[["Wie geht es Ihnen?","كيف حالكم؟ (رسمي)"],["Mir geht es gut","أنا بخير"],["Nicht so gut","ماشي مزيان بزاف"],["Und dir?","وأنت؟"],["Bis später","إلى اللقاء لاحقا"],["Bis morgen","إلى الغد"],["Schönen Tag noch","نهارك سعيد"],["Herzlich willkommen","أهلا وسهلا"],["Gute Reise","رحلة موفقة"],["Gute Besserung","الشفاء العاجل"],["Alles Gute","كل التوفيق"],["Viel Glück","حظ سعيد"]]},
+{t:"الأسئلة",e:"Fragen",n:"سؤال بكلمة استفهام: الفعل فالمكان الثاني (Wo wohnst du?). سؤال جوابه نعم/لا: الفعل فالأول (Hast du Zeit?).",w:[["Was?","ماذا؟"],["Wer?","من؟"],["Wo?","أين؟"],["Wann?","متى؟"],["Warum?","لماذا؟"],["Wie viel?","كم؟"],["Was ist das?","ما هذا؟"],["Wie sagt man ... auf Deutsch?","كيف نقول ... بالألمانية؟"],["Ich verstehe nicht","ما فهمتش"],["Noch einmal, bitte","عاود من فضلك"],["Langsamer, bitte","بشوية من فضلك"],["Sprechen Sie Englisch?","واش كتهدر الإنجليزية؟"]]},
+{t:"فالمقهى",e:"Im Café",n:"للطلب بأدب: Ich hätte gern + اسم. مع المذكر كيولي einen: Ich hätte gern einen Kaffee. مع المؤنث والمحايد: eine Cola، ein Eis.",w:[["Ich hätte gern einen Kaffee","بغيت قهوة"],["Einen Tee, bitte","شاي من فضلك"],["mit Milch","بالحليب"],["ohne Zucker","بدون سكر"],["der Saft","عصير"],["der Kuchen","كعكة"],["das Eis","مثلجات"],["Noch etwas?","شي حاجة أخرى؟"],["Hier oder zum Mitnehmen?","هنا ولا للأخذ؟"],["Zum Mitnehmen","للأخذ"],["Die Rechnung, bitte","الحساب من فضلك"],["Stimmt so","الباقي ليك"]]},
+{t:"فالمطعم",e:"Im Restaurant",n:"Ich nehme + اسم = غادي ناخد. للنفي مع الاسم: Ich esse kein Schweinefleisch (kein + اسم). السؤال بأدب: Was empfehlen Sie?",w:[["Einen Tisch für zwei","طاولة لشخصين"],["die Speisekarte","قائمة الطعام"],["Was empfehlen Sie?","شنو كتنصح؟"],["die Vorspeise","مقبلات"],["das Hauptgericht","الطبق الرئيسي"],["der Nachtisch","حلوى"],["Ich nehme ...","غادي ناخد ..."],["Ich esse kein Schweinefleisch","ما كناكلش لحم الخنزير"],["Ich bin allergisch gegen ...","عندي حساسية من ..."],["Das schmeckt gut","طعمو لذيذ"],["Zahlen, bitte","الدفع من فضلك"],["Getrennt oder zusammen?","كل واحد بوحدو ولا مجتمعين؟"]]},
+{t:"عند الطبيب",e:"Beim Arzt",n:"للألم: Ich habe + ألم (Ich habe Kopfschmerzen). وللتعبير عن مكان الألم: Mein Kopf tut weh = راسي كيوجعني.",w:[["Ich bin krank","أنا مريض"],["der Arzt","طبيب"],["die Apotheke","صيدلية"],["das Medikament","دواء"],["die Kopfschmerzen","صداع"],["die Bauchschmerzen","ألم البطن"],["das Fieber","حمى"],["der Husten","سعال"],["der Hals","حلق"],["Es tut weh","كيوجع"],["Ich brauche einen Termin","خاصني موعد"],["Ich brauche einen Notarzt","خاصني الإسعاف"]]},
+{t:"الهاتف والمواعيد",e:"Telefon und Termine",n:"فالتلفون كنقولو: Hier ist + اسم (معك ...). وللموعد: Haben Sie am Montag Zeit؟ والجواب: Ja, das passt / Leider nicht.",w:[["Hallo, hier ist ...","ألو، معك ..."],["Kann ich ... sprechen?","نقدر نهدر مع ...؟"],["Einen Moment, bitte","لحظة من فضلك"],["Ich rufe später an","غادي نعيط من بعد"],["der Termin","موعد"],["Haben Sie Zeit?","واش عندك وقت؟"],["Passt es Ihnen?","واش كيناسبك؟"],["Das passt gut","هادشي مناسب"],["Das geht leider nicht","للأسف ما يمكنش"],["die Telefonnummer","رقم الهاتف"],["die E-Mail","بريد إلكتروني"],["Wie ist Ihre Nummer?","شنو رقمك؟"]]},
+{t:"الألوان والطقس",e:"Farben und Wetter",n:"للطقس كنقولو Es ist + صفة: Es ist kalt. أو Es regnet = كتشتي. Es schneit = كتثلج.",w:[["rot","أحمر"],["blau","أزرق"],["grün","أخضر"],["gelb","أصفر"],["schwarz","أسود"],["weiß","أبيض"],["die Sonne","شمس"],["der Regen","مطر"],["kalt","بارد"],["warm","دافئ"],["heiß","حار"],["Wie ist das Wetter?","كيفاش الطقس؟"]]}
+];
+var A=document.getElementById("app"),P={};
+try{P=JSON.parse(localStorage.getItem("a1p")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("a1p",JSON.stringify(P))}catch(e){}}
+function say(t){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t.replace(/\.\.\./g,""));u.lang="de-DE";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+function sh(a){return a.slice().sort(function(){return Math.random()-.5})}
+function home(){
+var d=U.filter(function(_,i){return P[i]>=70}).length;
+A.innerHTML='<h1>ألماني A1</h1><p class="sub">'+U.length+' دروس للمبتدئين، مع النطق والاختبارات</p><div class="bar"><i style="width:'+d/U.length*100+'%"></i></div>'+
+U.map(function(u,i){return '<button class="unit" data-i="'+i+'"><span class="n">'+(i+1)+'</span><span><b>'+u.t+'</b><small dir="ltr" style="text-align:right">'+u.e+'</small></span>'+(P[i]!=null?'<span class="s">'+P[i]+'%</span>':'')+'</button>'}).join("");
+A.querySelectorAll(".unit").forEach(function(b){b.onclick=function(){unit(+b.dataset.i)}});
+window.scrollTo(0,0)}
+function unit(i){
+var u=U[i];
+A.innerHTML='<button class="back">رجوع</button><h2>'+u.t+'</h2><p class="note">'+u.n+'</p><p class="sub">اضغط على الكلمة باش تسمع النطق</p>'+
+u.w.map(function(x,j){return '<button class="w" data-j="'+j+'"><span class="de">'+x[0]+'</span><span class="ar">'+x[1]+'</span></button>'}).join("")+
+'<button class="btn" id="go">ابدأ الاختبار</button>';
+A.querySelector(".back").onclick=home;
+A.querySelectorAll(".w").forEach(function(b){b.onclick=function(){say(u.w[+b.dataset.j][0])}});
+document.getElementById("go").onclick=function(){quiz(i)};
+window.scrollTo(0,0)}
+function quiz(i){
+var u=U[i],qs=sh(u.w).slice(0,8),k=0,sc=0;
+function show(){
+var w=qs[k],rev=Math.random()<.5,pool=u.w.filter(function(x){return x!==w}),
+o=sh(sh(pool).slice(0,3).concat([w])),ans=rev?w[1]:w[0];
+A.innerHTML='<button class="back">رجوع</button><p class="sub">السؤال '+(k+1)+' من '+qs.length+'</p><div class="bar"><i style="width:'+k/qs.length*100+'%"></i></div><p class="q">'+(rev?'كيفاش كنقولو بالألمانية: '+w[1]:'شنو معنى: <span>'+w[0]+'</span>')+'؟</p>'+
+o.map(function(x,j){return '<button class="opt" data-j="'+j+'">'+(rev?'<span dir="ltr">'+x[0]+'</span>':x[1])+'</button>'}).join("");
+A.querySelector(".back").onclick=function(){unit(i)};
+if(!rev)say(w[0]);
+var done=false;
+A.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){
+if(done)return;done=true;
+var x=o[+b.dataset.j],good=x===w;
+if(good)sc++;
+b.classList.add(good?"ok":"bad");
+if(!good)A.querySelectorAll(".opt").forEach(function(c){if(o[+c.dataset.j]===w)c.classList.add("ok")});
+say(w[0]);
+setTimeout(function(){k++;k<qs.length?show():end()},1100)}})}
+function end(){
+var p=Math.round(sc/qs.length*100);
+if(P[i]==null||p>P[i])P[i]=p;save();
+A.innerHTML='<div class="big">'+p+'%</div><p class="sub" style="text-align:center">'+sc+' من '+qs.length+' صحيحة. '+(p>=70?'أحسنت، درس مكتمل.':'عاود المحاولة باش توصل لـ 70%.')+'</p><button class="btn" id="r">عاود الاختبار</button><button class="btn" id="h" style="background:var(--panel);color:var(--ink);border:1px solid var(--line)">كل الدروس</button>';
+document.getElementById("r").onclick=function(){quiz(i)};
+document.getElementById("h").onclick=home}
+show()}
+home();
+</script>
+</body>
+</html>
