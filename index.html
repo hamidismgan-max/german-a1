@@ -67,7 +67,10 @@ var U=[
 var A=document.getElementById("app"),P={};
 try{P=JSON.parse(localStorage.getItem("a1p")||"{}")}catch(e){}
 function save(){try{localStorage.setItem("a1p",JSON.stringify(P))}catch(e){}}
-function say(t){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t.replace(/\.\.\./g,""));u.lang="de-DE";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+function say(t){t=t.replace(/\.\.\./g,"");
+try{var C=window.Capacitor,T=C&&C.Plugins&&C.Plugins.TextToSpeech;
+if(T){Promise.resolve(T.stop()).catch(function(){}).then(function(){return T.speak({text:t,lang:"de-DE",rate:.85,pitch:1,volume:1,category:"ambient"})}).catch(function(){});return}}catch(e){}
+try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="de-DE";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
 function sh(a){return a.slice().sort(function(){return Math.random()-.5})}
 function home(){
 var d=U.filter(function(_,i){return P[i]>=70}).length;
